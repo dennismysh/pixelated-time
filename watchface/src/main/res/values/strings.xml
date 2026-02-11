@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">Pixelated Time</string>
+    <string name="clock_face_label">Clock Face</string>
+    <string name="color_label">Color Theme</string>
+    <string name="color_green">Green</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_amber">Amber</string>
+
+    <!-- Clock face names -->
+    <string name="face_analog_classic">Classic</string>
+    <string name="face_analog_minimal">Minimal</string>
+    <string name="face_analog_roman">Roman</string>
+    <string name="face_analog_dots">Dots</string>
+    <string name="face_analog_indices">Indices</string>
+    <string name="face_digital_standard">Standard</string>
+    <string name="face_digital_binary">Binary</string>
+    <string name="face_digital_blocks">Blocks</string>
+    <string name="face_digital_segments">Segments</string>
+    <string name="face_digital_word">Word Clock</string>
+
+    <!-- Hour words -->
+    <string name="hour_one">one</string>
+    <string name="hour_two">two</string>
+    <string name="hour_three">three</string>
+    <string name="hour_four">four</string>
+    <string name="hour_five">five</string>
+    <string name="hour_six">six</string>
+    <string name="hour_seven">seven</string>
+    <string name="hour_eight">eight</string>
+    <string name="hour_nine">nine</string>
+    <string name="hour_ten">ten</string>
+    <string name="hour_eleven">eleven</string>
+    <string name="hour_twelve">twelve</string>
+
+    <!-- Minute words (0-59) -->
+    <string name="min_00">o\'clock</string>
+    <string name="min_01">one</string>
+    <string name="min_02">two</string>
+    <string name="min_03">three</string>
+    <string name="min_04">four</string>
+    <string name="min_05">five</string>
+    <string name="min_06">six</string>
+    <string name="min_07">seven</string>
+    <string name="min_08">eight</string>
+    <string name="min_09">nine</string>
+    <string name="min_10">ten</string>
+    <string name="min_11">eleven</string>
+    <string name="min_12">twelve</string>
+    <string name="min_13">thirteen</string>
+    <string name="min_14">fourteen</string>
+    <string name="min_15">fifteen</string>
+    <string name="min_16">sixteen</string>
+    <string name="min_17">seventeen</string>
+    <string name="min_18">eighteen</string>
+    <string name="min_19">nineteen</string>
+    <string name="min_20">twenty</string>
+    <string name="min_21">twenty-one</string>
+    <string name="min_22">twenty-two</string>
+    <string name="min_23">twenty-three</string>
+    <string name="min_24">twenty-four</string>
+    <string name="min_25">twenty-five</string>
+    <string name="min_26">twenty-six</string>
+    <string name="min_27">twenty-seven</string>
+    <string name="min_28">twenty-eight</string>
+    <string name="min_29">twenty-nine</string>
+    <string name="min_30">thirty</string>
+    <string name="min_31">thirty-one</string>
+    <string name="min_32">thirty-two</string>
+    <string name="min_33">thirty-three</string>
+    <string name="min_34">thirty-four</string>
+    <string name="min_35">thirty-five</string>
+    <string name="min_36">thirty-six</string>
+    <string name="min_37">thirty-seven</string>
+    <string name="min_38">thirty-eight</string>
+    <string name="min_39">thirty-nine</string>
+    <string name="min_40">forty</string>
+    <string name="min_41">forty-one</string>
+    <string name="min_42">forty-two</string>
+    <string name="min_43">forty-three</string>
+    <string name="min_44">forty-four</string>
+    <string name="min_45">forty-five</string>
+    <string name="min_46">forty-six</string>
+    <string name="min_47">forty-seven</string>
+    <string name="min_48">forty-eight</string>
+    <string name="min_49">forty-nine</string>
+    <string name="min_50">fifty</string>
+    <string name="min_51">fifty-one</string>
+    <string name="min_52">fifty-two</string>
+    <string name="min_53">fifty-three</string>
+    <string name="min_54">fifty-four</string>
+    <string name="min_55">fifty-five</string>
+    <string name="min_56">fifty-six</string>
+    <string name="min_57">fifty-seven</string>
+    <string name="min_58">fifty-eight</string>
+    <string name="min_59">fifty-nine</string>
+</resources>
