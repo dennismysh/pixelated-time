@@ -16,6 +16,13 @@ val GeistMonoBold = FontFamily(Font(R.font.geist_mono_bold, FontWeight.Bold))
 val GeistMonoBlack = FontFamily(Font(R.font.geist_mono_black, FontWeight.Black))
 val GeistMonoUltraBlack = FontFamily(Font(R.font.geist_mono_ultrablack, FontWeight.ExtraBold))
 
+// Geist Pixel variants
+val GeistPixelSquare = FontFamily(Font(R.font.geist_pixel_square, FontWeight.Normal))
+val GeistPixelGrid = FontFamily(Font(R.font.geist_pixel_grid, FontWeight.Normal))
+val GeistPixelCircle = FontFamily(Font(R.font.geist_pixel_circle, FontWeight.Normal))
+val GeistPixelTriangle = FontFamily(Font(R.font.geist_pixel_triangle, FontWeight.Normal))
+val GeistPixelLine = FontFamily(Font(R.font.geist_pixel_line, FontWeight.Normal))
+
 val GeistMonoFull = FontFamily(
     Font(R.font.geist_mono_thin, FontWeight.Thin),
     Font(R.font.geist_mono_ultralight, FontWeight.ExtraLight),
@@ -38,4 +45,9 @@ fun fontFamilyFor(choice: FontChoice): FontFamily = when (choice) {
     FontChoice.BOLD -> GeistMonoBold
     FontChoice.BLACK -> GeistMonoBlack
     FontChoice.ULTRA_BLACK -> GeistMonoUltraBlack
+    FontChoice.PIXEL_SQUARE -> GeistPixelSquare
+    FontChoice.PIXEL_GRID -> GeistPixelGrid
+    FontChoice.PIXEL_CIRCLE -> GeistPixelCircle
+    FontChoice.PIXEL_TRIANGLE -> GeistPixelTriangle
+    FontChoice.PIXEL_LINE -> GeistPixelLine
 }

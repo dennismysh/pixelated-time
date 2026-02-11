@@ -101,7 +101,21 @@ fun SettingsScreen(
         SectionHeader("FONT STYLE")
         Spacer(modifier = Modifier.height(8.dp))
 
-        FontChoice.entries.forEach { font ->
+        // Geist Mono weights
+        CategoryLabel("Geist Mono")
+        FontChoice.monoFonts().forEach { font ->
+            FontOption(
+                font = font,
+                isSelected = font == selectedFont,
+                onClick = { onFontSelected(font) }
+            )
+        }
+
+        Spacer(modifier = Modifier.height(8.dp))
+
+        // Geist Pixel variants
+        CategoryLabel("Geist Pixel")
+        FontChoice.pixelFonts().forEach { font ->
             FontOption(
                 font = font,
                 isSelected = font == selectedFont,
